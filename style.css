@@ -1,0 +1,113 @@
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css?family=Lora:400,700|Roboto:300,400,700");
+
+/* Import components */
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+
+/* General style rules */
+body {
+  background-color: lightblue;
+  background-position: center
+  text-align: center;
+}
+
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0;
+  background-position: center
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+}
+
+a {
+  text-decoration: none;
+}
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+@media (max-width: 960px) {
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  .container {
+    width: 300px;
+  }
+}
+.avatar {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+.btn-primary {
+  background-color: #1e90ff;
+  color: blue;
+  padding: 15px 25px;
+  border-radius: 4px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  background-color: #0f78d1;
+}
+.banner {
+  .banner {
+  background-image:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("../images/paris.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 150px 0;
+  text-align: center;
+}
+
+}
+.banner h1 {
+  color: blue;
+  font-size: 50px;
+}
+
+.banner h2 {
+  color: green;
+  font-size: 30px;
+  font-weight: lighter;
+  opacity: 0.8;
+}
+@import url("components/card.css");
+.card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  background: white;
+  border-radius: 4px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 150px;
+  border-radius: 4px;
+}
+
+.card h3 {
+  flex-grow: 1;
+  padding-left: 20px;
+}
